@@ -224,3 +224,6 @@ __marimo__/
 data/
 
 models/
+
+notebooks/*.ipynb
+!notebooks/01_explore_reviews.ipynb
